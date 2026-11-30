@@ -57,6 +57,8 @@ Alla prima apertura la Home ti indica i passaggi da completare. Crea una congreg
 
 Imposta il nome, il luogo della congregazione, l’indirizzo della Sala del Regno e gli orari delle adunanze infrasettimanale e del fine settimana. L’indirizzo della Sala si può riutilizzare come luogo di appuntamenti e adunanze di servizio. Se cambi congregazione, puoi archiviare quella attiva e consultarla successivamente dal Profilo.
 
+La scheda riepilogativa mostra **Orari adunanze**, poi su righe distinte **Infrasettimanale: giorno orario** e **Fine settimana: giorno orario**. Se è impostata una sola adunanza, l’altra riga indica **Non impostato**.
+
 - **Modifica congregazione** è la matita in alto a destra sulla scheda. Su smartphone puoi far scorrere la scheda verso destra per mostrare la stessa azione. **Archivia** mette da parte la congregazione e il suo storico.
 - **Condividi** invia per email un invito personale con le impostazioni, i componenti, le famiglie e le adunanze di servizio. Se usi BroTime come ospite, accedi e trasferisci la congregazione al tuo account per riprendere l’invio.
 - Apri **Importa** nell’email entro sette giorni e accedi con l’indirizzo che ha ricevuto l’invito. Se non trovi il messaggio, controlla anche Spam o Posta indesiderata. Se crei un account, conferma l’indirizzo e torna a BroTime. Il link resta disponibile fino all’importazione riuscita. Al primo accesso il tutorial si apre dopo l’importazione.
