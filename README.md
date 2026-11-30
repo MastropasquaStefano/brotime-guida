@@ -99,7 +99,7 @@ Scegli **Ministero** o **Svago** e il periodo da esaminare. Puoi usare tutto lo 
 - **Segnala un Problema** permette agli utenti connessi di inviare oggetto e messaggio insieme all’email dell’account e all’ora di invio.
 - **Versione App** mostra il numero di versione e la data di aggiornamento. **Note di rilascio** apre lo storico delle novità. Il collegamento subito sotto apre questa guida su GitHub.
 - **Eliminazione account** consente di scaricare prima un archivio JSON dei dati disponibili e di confermare l’eliminazione dell’account.
-- **Informazioni su BroTime** descrive lo scopo dell’app.
+- In **Informazioni su BroTime**, tocca **Condividi** per inviare la descrizione, il link all’app e la guida GitHub tramite le app compatibili del dispositivo. Se il menu di condivisione è indisponibile, usa **Copia descrizione e link** e incolla il messaggio dove preferisci. Puoi usare il comando anche come ospite.
 
 ### Installazione, aggiornamenti e uso offline
 
