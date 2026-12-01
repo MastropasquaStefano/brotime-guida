@@ -15,7 +15,7 @@ BroTime è un’agenda personale in italiano per organizzare il ministero e lo s
 
 Quando crei o modifichi una scheda, il titolo, la freccia **Indietro**, l’icona **Salva** e la **X** restano visibili in alto mentre scorri il modulo. L’icona **Salva** esegue gli stessi controlli del pulsante in fondo.
 
-Nei campi di testo e ricerca, la **X interna a destra** compare quando è presente un contenuto e permette di cancellarlo con un tocco, mantenendo il focus sul campo. Vale anche per indirizzi, recapiti e messaggi. Non cambia la selezione delle schede o salva il modulo; i campi non modificabili non mostrano la X.
+Nei campi di testo e ricerca, la **X interna a destra** compare quando è presente un contenuto e permette di cancellarlo con un tocco, mantenendo il focus sul campo. Vale anche per indirizzi, recapiti e messaggi. Non modifica le selezioni e non salva il modulo; i campi non modificabili non mostrano la X.
 
 ### Home
 
