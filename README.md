@@ -15,6 +15,8 @@ BroTime è un’agenda personale in italiano per organizzare il ministero e lo s
 
 Quando crei o modifichi una scheda, il titolo, la freccia **Indietro**, l’icona **Salva** e la **X** restano visibili in alto mentre scorri il modulo. L’icona **Salva** esegue gli stessi controlli del pulsante in fondo.
 
+Nei campi di testo e ricerca, la **X interna a destra** compare quando è presente un contenuto e permette di cancellarlo con un tocco, mantenendo il focus sul campo. Vale anche per indirizzi, recapiti e messaggi. Non cambia la selezione delle schede o salva il modulo; i campi non modificabili non mostrano la X.
+
 ### Home
 
 Alla prima apertura la Home ti indica i passaggi da completare. Crea una congregazione e aggiungi almeno un componente per iniziare a organizzare gli appuntamenti. Al primo accesso con un nuovo account, il tutorial ti spiega in quattro passaggi come impostare la congregazione, aggiungere partecipanti, fissare il primo appuntamento e ritrovarlo in Home e nel Registro. Puoi saltarlo e riaprirlo dal Profilo.
@@ -74,6 +76,7 @@ La scheda riepilogativa mostra **Orari adunanze**, poi su righe distinte **Infra
 - Accanto alla matita, l’**icona familiare verde** apre i componenti della famiglia ed evidenzia la persona scelta. Se esistono più collegamenti, li mostra tutti. L’**icona arancione con +** permette di aggiungere il componente a una famiglia esistente: cerca il nome della famiglia o di un membro, controlla l’indirizzo e il segnalino che verranno ereditati e conferma. Chiudendo senza confermare non cambia nulla.
 - **Possibili duplicati** segnala sopra l’elenco le schede da confrontare. Nome e cognome insieme a telefono o email uguali danno una corrispondenza forte; omonimi e recapiti condivisi restano da verificare. Il solo cognome non genera una segnalazione. Apri **Confronta le schede segnalate**, controlla i motivi e scegli **Confronta e unisci** per decidere i valori da conservare. Nessuna unione è automatica; i collegamenti a famiglie e appuntamenti vengono mantenuti.
 - **Ordina per → Nome** mostra **Nome Cognome**; scegliendo **Cognome** mostra **Cognome Nome**. La stessa regola vale nei selettori dei moduli famiglia e nell’elenco delle nuove schede vCard. Le selezioni e la ricerca restano valide quando cambi ordine; i campi salvati e i nomi delle famiglie non cambiano.
+- Nell’ordinamento della rubrica, **Famiglia assegnata** mostra prima i componenti che appartengono a una famiglia; **Famiglia non assegnata** mostra prima gli altri. All’interno dei due gruppi resta l’ordine alfabetico per nome o cognome già scelto. La preferenza viene ricordata sul dispositivo. **Seleziona componenti**, a sinistra subito sopra l’elenco, ha un carattere leggermente più grande e una distanza ridotta dalla tabella dei nomi.
 - Scrivendo il **Nome** di un componente, BroTime propone **Maschile** o **Femminile** per i nomi riconosciuti. Se il nome è ambiguo o sconosciuto, lascia **Non indicato** e mostra **genere non rilevato**. Puoi scegliere il genere a mano: la scelta manuale e il genere già salvato non vengono sovrascritti automaticamente.
 - Nei moduli di creazione e modifica di componenti e famiglie, **Riutilizza** e **Usa posizione** sono affiancati e centrati tra il campo Indirizzo e la mappa. **Riutilizza** apre la ricerca tra **Componenti** e **Famiglie** con indirizzo e segnalino validi già salvati. Scegli una scheda per copiarli nella bozza, poi correggi liberamente il testo o il punto. La copia non crea un collegamento con la scheda di origine. Annullando il selettore mantieni la bozza; chiudendo il modulo senza salvare scarti le modifiche. **Usa posizione** rileva la posizione attuale del dispositivo; **Salva posizione** mantiene il testo dell’indirizzo.
 - **Unisci componenti** accorpa due schede della stessa persona scegliendo, per ogni dato, quale valore conservare.
@@ -88,6 +91,8 @@ La scheda riepilogativa mostra **Orari adunanze**, poi su righe distinte **Infra
 - Dopo il caricamento di un file **CSV o vCard**, **Cambia file** resta a sinistra nella barra inferiore e **Importa (N)** a destra, insieme al comando nell’intestazione vicino alla X. Conteggio, disponibilità e azioni sono sincronizzati. Nel riepilogo entrambi confermano l’importazione; durante l’abbinamento CSV mostrano **Mostra anteprima**. La barra resta visibile mentre scorri i dati e si adatta allo spazio disponibile, anche con la tastiera aperta.
 
 #### Adunanze per il servizio di campo
+
+La sezione parte chiusa per raggiungere più rapidamente componenti e famiglie. **Mostra adunanze** apre l’elenco e diventa **Nascondi adunanze** per richiuderlo. **Aggiungi adunanza** resta sempre disponibile accanto, su un pulsante della stessa grandezza.
 
 - **Aggiungi adunanza** permette di scegliere il giorno della settimana, l’ora e il luogo. Puoi usare Casa Fam., la Sala del Regno, un luogo preferito o un indirizzo manuale.
 - Spuntando **Gruppo di Servizio** puoi indicare facoltativamente un luogo abituale e assegnare un luogo a una data specifica. Le altre adunanze conservano il luogo settimanale che hai impostato finché lo modifichi.
