@@ -27,7 +27,7 @@ Alla prima apertura la Home ti indica i passaggi da completare. Crea una congreg
 
 ### Ministero e Svago
 
-**Ministero** raccoglie gli appuntamenti per il servizio. **Svago** raccoglie i momenti da trascorrere insieme, classificati per tipologia. Le due sezioni hanno elenchi e registri distinti. Le schede mostrano come titolo i partecipanti, anche quando sono selezionate più persone e famiglie. Per Svago, l’icona della tipologia compare in un riquadro separato e distanziato sopra quello con giorno e mese. Senza una tipologia selezionata non compare alcuna icona; Altro usa un cerchio vuoto. I dati storici vengono conservati.
+**Ministero** raccoglie gli appuntamenti per il servizio. **Svago** raccoglie i momenti da trascorrere insieme, classificati per tipologia. Le due sezioni hanno elenchi e registri distinti. Le schede mostrano come titolo i partecipanti, anche quando sono selezionate più persone e famiglie. Per Svago, l’icona della tipologia compare in un riquadro separato e distanziato sopra quello con giorno e mese. Senza una tipologia selezionata non compare alcuna icona; Altro usa un cerchio vuoto. Le schede Svago mantengono gli stessi bordi e comandi verdi anche in Home. L’icona Duplica ha lo stesso spessore di tratto di matita e cestino. I dati storici vengono conservati.
 
 #### Creare o modificare un appuntamento
 
@@ -101,7 +101,7 @@ La sezione parte chiusa per raggiungere più rapidamente componenti e famiglie. 
 - Le schede dei gruppi mostrano **Gruppo di Servizio** come titolo, anche quando il luogo è la casa di una famiglia. Sotto giorno e orario compare l’indirizzo della data visualizzata oppure **Luogo da definire** quando non è stato assegnato; in quel caso **Vai ora** non viene mostrato.
 - Quando una sede abituale usa **Casa Fam.**, il salvataggio dell’indirizzo o del segnalino della famiglia aggiorna subito anche le adunanze collegate a quella famiglia. Vale anche quando modifichi l’indirizzo familiare attraverso un componente. I luoghi manuali e le sedi impostate per una singola data restano conservati.
 - Sulle schede salvate trovi **Modifica**, **Cambia Luogo** ed **Elimina**. Per creare un’altra adunanza dagli stessi dati, tocca l’icona di copia o tieni premuta la scheda in **Congregazione**.
-- Le adunanze del giorno compaiono in **Home** e **Ministero** con l’etichetta **Adunanza di Servizio** e restano visibili fino a 30 minuti dopo l’orario di inizio. Le schede mostrano il luogo, l’ora e l’indirizzo disponibile, con **Vai ora** per la navigazione.
+- Le adunanze del giorno compaiono in **Home** e **Ministero** con l’etichetta **Adunanza di Servizio** e restano visibili fino a 30 minuti dopo l’orario di inizio. Le schede usano le stesse dimensioni e posizioni dei riepiloghi di Ministero e Svago: data a sinistra, titolo e orario al centro, **Vai ora** a destra e indirizzo disponibile su una riga separata. Anche le schede settimanali mantengono caratteri e spaziature coerenti.
 
 ### Stats
 
